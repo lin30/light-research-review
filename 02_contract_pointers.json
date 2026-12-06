@@ -1,0 +1,19 @@
+{
+  "control_195": [
+    "recommendation_chain_contract_id",
+    "CONTRACT|2026-12-02|cloud_light_v4_0_12_current_industry_view|v1",
+    "manual_user_authorized_light_20261202",
+    "2026-12-02T07:04:39+08:00"
+  ],
+  "control_202": [
+    "system_contract_current_id",
+    "CONTRACT|2026-12-02|cloud_light_v4_0_12_current_industry_view|v1",
+    "manual_user_authorized_light_20261202",
+    "2026-12-02T07:04:39+08:00"
+  ],
+  "snapshot_row": 791,
+  "matched_report_rows": [
+    791
+  ],
+  "matched_type": "system_contract"
+}
